@@ -325,6 +325,20 @@ what was already tried, the workaround available now, and a recommendation.
 later. Precedent: the 2026-07-08 wireless-feed dropout (fixes.md §1) burned a
 session on inter-VLAN UDP filtering that a same-Wi-Fi workaround sidestepped.
 
+## Agent skills
+
+### Issue tracker
+
+Issues live in this repo's GitHub Issues (`aryan285patyal/lifeos`). See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `CONTEXT.md` + `docs/adr/` at the repo root (created lazily). See `docs/agents/domain.md`.
+
 ## Git conventions
 
 - **Never add a `Co-Authored-By: Claude` trailer** (or any co-author tag) to
