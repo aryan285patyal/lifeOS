@@ -467,4 +467,4 @@ designDecisions.md, and to-do.md.
 
 - **What:** Added `docs/agents/issue-tracker.md` (GitHub Issues, plus REST fallbacks for cloud sessions), `docs/agents/triage-labels.md` (default five labels) and `docs/agents/domain.md` (single-context `CONTEXT.md` + `docs/adr/`), and an `## Agent skills` section in CLAUDE.md pointing at them.
 - **Why:** The engineering skills (wayfinder, to-tickets, triage, to-spec) read these to know where tickets live; set up before planning the V2 rebuild.
-- **Pushed:** no (uncommitted)
+- **Pushed:** yes (f563017)
