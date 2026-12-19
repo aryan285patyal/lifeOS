@@ -462,3 +462,9 @@ designDecisions.md, and to-do.md.
   Serial tearing persists at ~0.3% (4 malformed lines in 1247); those parse as
   `RAW` and are ignored, unchanged by this work.
 - **Pushed:** yes (435212c)
+
+## 2026-12-18 17:00 — Agent-skills setup (issue tracker, triage labels, domain docs)
+
+- **What:** Added `docs/agents/issue-tracker.md` (GitHub Issues, plus REST fallbacks for cloud sessions), `docs/agents/triage-labels.md` (default five labels) and `docs/agents/domain.md` (single-context `CONTEXT.md` + `docs/adr/`), and an `## Agent skills` section in CLAUDE.md pointing at them.
+- **Why:** The engineering skills (wayfinder, to-tickets, triage, to-spec) read these to know where tickets live; set up before planning the V2 rebuild.
+- **Pushed:** no (uncommitted)
